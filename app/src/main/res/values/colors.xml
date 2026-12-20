@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gallery_canvas">#FFF3F6FB</color>
+    <color name="pure_white">#FFFFFFFF</color>
+    <color name="ink_primary">#FF0B1220</color>
+</resources>
